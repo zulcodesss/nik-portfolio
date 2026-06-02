@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Nik Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="is-loading">
+
+<div class="archive-loader" id="archiveLoader" aria-label="Loading portfolio">
+    <div class="loader-core">
+        <span class="loader-mark">NIK</span>
+        <p>Initializing Portfolio Archive</p>
+        <div class="loader-bar"><span></span></div>
+    </div>
+</div>
+
+<main class="portfolio">
+
+    <section class="hero-section">
+
+        <div class="hero-dashboard">
+
+            <div class="resonance-orbit-bg" aria-hidden="true">
+                <span class="orbit-ring outer-orbit-ring">
+                    <span class="orbit-marker circle-marker"></span>
+                </span>
+                <span class="orbit-ring inner-orbit-ring">
+                    <span class="orbit-marker square-marker"></span>
+                </span>
+            </div>
+
+            <div class="dashboard-navbar">
+                <div class="logo">NIK</div>
+            </div>
+
+            <div class="hero-main">
+
+                <div class="hero-left">
+
+                    <div class="hero-image-box">
+                        <img
+                            src="assets/images/your-photo.png"
+                            alt="Nik Photo"
+                            class="hero-image hero-image-primary"
+                        />
+                        <img
+                            src="assets/images/hover-photo.jpeg"
+                            alt=""
+                            class="hero-image hero-image-hover"
+                            aria-hidden="true"
+                        />
+                    </div>
+
+                    <div class="topic-carousel" aria-label="Profile topic orbit"></div>
+
+                    <div class="topic-indicators" aria-label="Topic indicators"></div>
+
+                </div>
+
+                <div class="hero-content">
+
+                    <p class="eyebrow">
+                        IT Student | Aspiring Software Engineer
+                    </p>
+
+                    <h1>
+                        Nik Muhd Zulkarnaiem Bin Nik Kob
+                    </h1>
+
+                    <p class="hero-description">
+    IT student at KPTM Batu Pahat who enjoys building mobile apps,
+    browser games, and interactive web systems.
+
+    Open to software development and other IT-related internship opportunities.
+</p>
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="assets/resume/resume.pdf"
+                            class="btn secondary-btn"
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            <span class="btn-symbol">CV</span>
+                            Download Resume
+                        </a>
+
+                    </div>
+
+                    <div class="profile-archive">
+
+                        <div class="archive-record">
+                            <span class="record-icon">{}</span>
+                            <span>Focus</span>
+                            <strong>Software Development</strong>
+                        </div>
+
+                        <div class="archive-record">
+                            <span class="record-icon">&lt;/&gt;</span>
+                            <span>Core Build</span>
+                            <strong>Android + Web Systems</strong>
+                        </div>
+
+                        <div class="archive-record">
+                            <span class="record-icon">DB</span>
+                            <span>Database</span>
+                            <strong>Firebase / Firestore</strong>
+                        </div>
+
+                        <div class="archive-record">
+                            <span class="record-icon">OK</span>
+                            <span>Status</span>
+                            <strong>Internship Ready</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="status-panel">
+
+                    <div class="database-header">
+                        <p>PROJECT DATABASE</p>
+                    </div>
+
+                    <button class="project-entry" type="button" onclick="openStudySync()">
+                        <span class="project-icon">APP</span>
+                        <span class="project-type">Android Application</span>
+                        <strong>StudySync</strong>
+                    </button>
+
+                    <button class="project-entry" type="button" onclick="openAssignmentRush()">
+                        <span class="project-icon">JS</span>
+                        <span class="project-type">Browser Game</span>
+                        <strong>Assignment Rush</strong>
+                    </button>
+
+                    <button class="project-entry" type="button" onclick="openFutureGame()">
+                        <span class="project-icon">API</span>
+                        <span class="project-type">Future Project</span>
+                        <strong>Future Full-Stack Game</strong>
+                    </button>
+
+                    <div class="pixel-avatar-card" aria-label="Pixel avatar of Nik">
+                        <img
+                            src="assets/images/nik-pixel-static.png"
+                            alt="Pixel avatar of Nik"
+                            class="pixel-avatar"
+                        />
+                        <span class="pixel-shadow"></span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- TOPIC MODAL -->
+<div id="topicModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+
+    <div class="modal-content">
+
+        <button id="closeModal" class="modal-close-button" type="button" aria-label="Close topic details">&times;</button>
+
+        <h2 id="modalTitle">About</h2>
+
+        <div id="modalText" class="topic-report"></div>
+
+    </div>
+
+</div>
+
+<!-- STUDYSYNC MODAL -->
+<div id="studySyncModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="studySyncTitle" aria-hidden="true">
+
+    <div class="modal-content">
+
+        <button class="close-modal modal-close-button" type="button" onclick="closeStudySync()" aria-label="Close StudySync details">
+            &times;
+        </button>
+
+        <p class="modal-label">ANDROID APPLICATION</p>
+
+        <h2 id="studySyncTitle" class="project-title">StudySync</h2>
+
+        <div class="modal-section">
+            <h3>Overview</h3>
+
+            <p>
+                StudySync is a student group assignment management application
+                designed to help teams manage tasks, deadlines, files, and
+                collaboration within a single platform.
+            </p>
+        </div>
+
+        <div class="modal-section">
+            <h3>Tech Stack</h3>
+
+            <div class="tech-stack">
+                <span>Kotlin</span>
+                <span>Firebase Auth</span>
+                <span>Firestore</span>
+                <span>Firebase Storage</span>
+            </div>
+        </div>
+
+        <div class="modal-section">
+            <h3>Key Features</h3>
+
+            <ul>
+                <li>Create and join groups</li>
+                <li>Task assignment and tracking</li>
+                <li>Role management</li>
+                <li>Group file storage</li>
+                <li>Real-time notifications</li>
+                <li>Upcoming deadline monitoring</li>
+            </ul>
+        </div>
+
+        <div class="modal-section">
+            <h3>What I Learned</h3>
+
+            <ul>
+                <li>Android application architecture</li>
+                <li>Firebase authentication workflow</li>
+                <li>Firestore database design</li>
+                <li>User interface and experience design</li>
+                <li>Managing a large personal software project</li>
+            </ul>
+        </div>
+
+        <div class="modal-section">
+
+    <h3>Application Screenshots</h3>
+
+    <div class="screenshot-gallery">
+
+        <div class="screenshot-card">
+            <img src="assets/images/studysync/login.png" alt="StudySync login screen" loading="lazy">
+            <p>Login screen integrated with Firebase Authentication for secure user access.</p>
+        </div>
+
+        <div class="screenshot-card">
+            <img src="assets/images/studysync/home2.png" alt="StudySync dashboard" loading="lazy">
+            <p>Main dashboard showing task summaries, study groups, quick actions, deadlines, and recent files.</p>
+        </div>
+
+        <div class="screenshot-card">
+            <img src="assets/images/studysync/home1.png" alt="StudySync populated dashboard" loading="lazy">
+            <p>Personalized dashboard view showing active groups and assignment progress.</p>
+        </div>
+
+        <div class="screenshot-card">
+            <img src="assets/images/studysync/create-group.png" alt="StudySync create group screen" loading="lazy">
+            <p>Group creation page where students can create assignment groups and define project details.</p>
+        </div>
+
+        <div class="screenshot-card">
+            <img src="assets/images/studysync/group.png" alt="StudySync group workspace" loading="lazy">
+            <p>Group workspace featuring member management, communication tools, and assignment coordination.</p>
+        </div>
+
+        <div class="screenshot-card">
+            <img src="assets/images/studysync/tasks.png" alt="StudySync task management screen" loading="lazy">
+            <p>Task tracking interface allowing students to monitor progress, status, and deadlines.</p>
+        </div>
+
+        <div class="screenshot-card">
+            <img src="assets/images/studysync/profile.png" alt="StudySync profile screen" loading="lazy">
+            <p>User profile page containing account information, settings, and personalization options.</p>
+        </div>
+
+    </div>
+
+</div>
+
+        <div class="modal-section">
+            <h3>Project Status</h3>
+
+            <p>
+                Active development. Core features such as group management,
+                task tracking, notifications, file sharing, and role management
+                have already been implemented, with improvements still in progress.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+<!-- ASSIGNMENT RUSH MODAL -->
+<div id="assignmentRushModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="assignmentRushTitle" aria-hidden="true">
+
+    <div class="modal-content">
+
+        <button class="close-modal modal-close-button" type="button" onclick="closeAssignmentRush()" aria-label="Close Assignment Rush details">
+            &times;
+        </button>
+
+        <p class="modal-label">BROWSER GAME</p>
+
+        <h2 id="assignmentRushTitle" class="project-title">Assignment Rush</h2>
+
+        <div class="modal-section">
+            <h3>Overview</h3>
+
+            <p>
+                Assignment Rush is a browser-based game built using HTML, CSS,
+                and JavaScript. Players collect assignments, avoid distractions,
+                and survive before the timer ends.
+            </p>
+        </div>
+
+        <div class="modal-section">
+            <h3>Tech Stack</h3>
+
+            <div class="tech-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>GitHub Pages</span>
+            </div>
+        </div>
+
+        <div class="modal-section">
+            <h3>Technical Features</h3>
+
+            <ul>
+                <li>JavaScript game logic</li>
+                <li>Collision detection</li>
+                <li>Score and timer system</li>
+                <li>Keyboard controls</li>
+                <li>DOM manipulation</li>
+            </ul>
+        </div>
+
+        <div class="modal-section">
+            <h3>Live Demo</h3>
+
+            <p>
+                This project is playable directly in the browser.
+            </p>
+
+            <a
+                href="https://zulcodesss.github.io/assignment-rush/"
+                class="play-demo-btn"
+                target="_blank"
+                rel="noopener"
+            >
+                Play Demo
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FUTURE GAME MODAL -->
+<div id="futureGameModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="futureGameTitle" aria-hidden="true">
+
+    <div class="modal-content">
+
+        <button class="close-modal modal-close-button" type="button" onclick="closeFutureGame()" aria-label="Close future project details">
+            &times;
+        </button>
+
+        <p class="modal-label">FUTURE PROJECT</p>
+
+        <h2 id="futureGameTitle" class="project-title">
+            Full-Stack Browser Game
+        </h2>
+
+        <div class="modal-section">
+            <h3>Overview</h3>
+
+            <p>
+                A planned browser-based full-stack game project designed to
+                help me gain hands-on experience with real-world software
+                engineering practices beyond frontend development.
+            </p>
+        </div>
+
+        <div class="modal-section">
+            <h3>Learning Goals</h3>
+
+            <ul>
+                <li>Frontend and backend integration</li>
+                <li>User authentication and authorization</li>
+                <li>Database design and management</li>
+                <li>REST API development</li>
+                <li>Hosting and deployment</li>
+                <li>Version control and project architecture</li>
+            </ul>
+        </div>
+
+        <div class="modal-section">
+            <h3>Planned Tech Stack</h3>
+
+            <div class="tech-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>Database</span>
+                <span>REST API</span>
+                <span>GitHub</span>
+            </div>
+        </div>
+
+        <div class="modal-section">
+            <h3>Current Status</h3>
+
+            <p>
+                Currently in planning stage. This project is intended to
+                become my largest personal software engineering project and
+                will be used to explore full-stack development concepts.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<nav class="mobile-action-bar" aria-label="Quick actions">
+    <a href="assets/resume/resume.pdf" target="_blank" rel="noopener"><span>CV</span>Resume</a>
+    <a href="mailto:zulkarnaiem03@gmail.com"><span>@</span>Email</a>
+    <button type="button" onclick="openModal(topics[4])"><span>ID</span>Contact</button>
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>
